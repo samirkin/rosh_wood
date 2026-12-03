@@ -524,6 +524,17 @@ img{max-width:100%;display:block}
 
 /* Слово «rosh wood.» на комп'ютері у два рядки; розмір підганяє скрипт (fitWord), щоб текст не заходив на ніжки лави */
 @media(min-width:961px){.word{font-size:clamp(72px,9vw,190px)}}
+
+/* Прибрано надзаголовки «Як ми працюємо», «Відгуки», «Контакти» (лишились для скрінрідерів); повітря на їх місці ≈ 36-64px */
+.process-title,.reviews-title{margin-top:clamp(36px,4.6vw,64px)}
+.contact-grid{margin-top:clamp(36px,4.6vw,64px)}
+
+/* Hero-напис «rosh wood.» контуром без заливки */
+.word{width:fit-content;padding:.16em .1em .2em;margin:-.16em -.1em -.2em;-webkit-text-stroke:0;color:transparent;-webkit-text-fill-color:transparent;background:linear-gradient(180deg,#F6EEDC 0%,#D8C39A 34%,#9E8761 68%,rgba(122,100,68,.22) 100%);-webkit-background-clip:text;background-clip:text}
+.word i{-webkit-text-fill-color:var(--accent-hi);color:var(--accent-hi);-webkit-text-stroke:0}
+
+/* Телефон: мінімальний відступ між підзаголовком і написом унизу (на 320px у RU/UA/EN вони стикались) */
+@media(max-width:960px){.side{margin-bottom:22px}}
 </style>
 <!-- GA4: вставити тег тут -->
 <!-- Meta Pixel: вставити тут -->
@@ -594,8 +605,7 @@ img{max-width:100%;display:block}
 <!-- Блок «Про нас»: від першої особи («ми»). Факти з брифу: 14 років, перфекціонізм, акуратність у цеху, гарантія, дерево найчастіше. Кількість людей у команді не вказано навмисно. -->
 <section class="about" id="about" aria-labelledby="about-h">
   <div class="about-head">
-    <p class="eyebrow-dark" id="about-h" data-az="Haqqımızda" data-en="About us" data-ua="Про нас" data-ru="О нас">Haqqımızda</p>
-    <span class="about-no" aria-hidden="true">/ 01</span>
+    <p class="sr-only" id="about-h" data-az="Haqqımızda" data-en="About us" data-ua="Про нас" data-ru="О нас">Haqqımızda</p>
   </div>
   <div class="about-body">
     <figure class="about-ph about-ph-a rev"><img src="img/about-1.webp" width="600" height="800" loading="lazy" alt="Kapitone divan" data-alt-en="Tufted sofa" data-alt-ua="Диван із капітоне" data-alt-ru="Диван с капитоне"></figure>
@@ -700,7 +710,7 @@ img{max-width:100%;display:block}
      не казали. Перед публікацією замінити на справжні відгуки й узгодити з людьми. -->
 <!-- Як ми працюємо: чотири кроки з плану (заявка, обговорення, виготовлення, монтаж). Тексти написані за відомими фактами: передзвін за 1 год, майстерня, монтаж. Гарантію не вказано, бо умов немає. -->
 <section class="process" id="process" aria-labelledby="process-h">
-  <p class="eyebrow-dark" data-az="Necə işləyirik" data-en="How we work" data-ua="Як ми працюємо" data-ru="Как мы работаем">Necə işləyirik</p>
+  <p class="sr-only" data-az="Necə işləyirik" data-en="How we work" data-ua="Як ми працюємо" data-ru="Как мы работаем">Necə işləyirik</p>
   <h2 class="process-title" id="process-h" data-az="Müraciətdən<br>montaja qədər<br>dörd addım" data-en="Four steps<br>from request<br>to installation" data-ua="Чотири кроки<br>від заявки<br>до монтажу" data-ru="Четыре шага<br>от заявки<br>до монтажа">Müraciətdən<br>montaja qədər<br>dörd addım</h2>
   <ol class="steps">
       <li class="step rev"><span class="step-n" aria-hidden="true">01</span><h3 data-az="Müraciət" data-en="Request" data-ua="Заявка" data-ru="Заявка">Müraciət</h3><p data-az="Sifariş buraxırsınız və ya WhatsApp-da yazırsınız. İş saatlarında 1 saat ərzində zəng edirik." data-en="You leave a request or write on WhatsApp. During working hours we call you back within an hour." data-ua="Залишаєте заявку або пишете у WhatsApp. У робочий час передзвонюємо протягом години." data-ru="Оставляете заявку или пишете в WhatsApp. В рабочее время перезваниваем в течение часа.">Sifariş buraxırsınız və ya WhatsApp-da yazırsınız. İş saatlarında 1 saat ərzində zəng edirik.</p></li>
@@ -713,8 +723,7 @@ img{max-width:100%;display:block}
 <section class="reviews" id="reviews" aria-labelledby="reviews-h">
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="rv-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.5 6.2 20.5l1.1-6.45-4.7-4.6 6.5-.95z"/></symbol></svg>
   <div class="reviews-head">
-    <p class="eyebrow-dark" id="reviews-h" data-az="Rəylər" data-en="Reviews" data-ua="Відгуки" data-ru="Отзывы">Rəylər</p>
-    <span class="about-no" aria-hidden="true">/ 03</span>
+    <p class="sr-only" id="reviews-h" data-az="Rəylər" data-en="Reviews" data-ua="Відгуки" data-ru="Отзывы">Rəylər</p>
   </div>
   <h2 class="reviews-title" data-az="Müştərilər nə deyir" data-en="What clients say" data-ua="Що кажуть клієнти" data-ru="Что говорят клиенты">Müştərilər nə deyir</h2>
   <div class="rv-acc" id="rv-acc" role="group" aria-label="Müştəri rəyləri">
@@ -761,7 +770,7 @@ img{max-width:100%;display:block}
 <!-- Фінальний блок: заклик + форма. УВАГА: форма поки без бекенду (data-endpoint порожній): заявки нікуди не відправляються,
      відвідувач бачить підтвердження. Перед запуском вписати адресу сервісу (Formspree тощо) в data-endpoint. -->
 <section class="contact" id="contact" aria-labelledby="contact-h">
-  <p class="eyebrow-light" data-az="Əlaqə" data-en="Contact" data-ua="Контакти" data-ru="Контакты">Əlaqə</p>
+  <p class="sr-only" data-az="Əlaqə" data-en="Contact" data-ua="Контакти" data-ru="Контакты">Əlaqə</p>
   <div class="contact-grid">
     <div class="contact-info">
       <h2 class="contact-title" id="contact-h" data-az="Ideyanız var?<br>Gəlin onu<br>müzakirə edək." data-en="Got an idea?<br>Let’s talk<br>about it." data-ua="Є задум?<br>Поговорімо<br>про нього." data-ru="Есть замысел?<br>Давайте поговорим<br>о нём.">Ideyanız var?<br>Gəlin onu<br>müzakirə edək.</h2>
