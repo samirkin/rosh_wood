@@ -1,0 +1,85 @@
+{
+  "items": [
+    {
+      "id": "tables",
+      "name": {
+        "az": "Masalar",
+        "en": "Tables",
+        "ua": "Столи",
+        "ru": "Столы"
+      }
+    },
+    {
+      "id": "chairs",
+      "name": {
+        "az": "Stullar",
+        "en": "Chairs",
+        "ua": "Стільці",
+        "ru": "Стулья"
+      }
+    },
+    {
+      "id": "wardrobes",
+      "name": {
+        "az": "Şkaflar və qarderoblar",
+        "en": "Wardrobes",
+        "ua": "Шафи й гардеробні",
+        "ru": "Шкафы и гардеробные"
+      }
+    },
+    {
+      "id": "soft",
+      "name": {
+        "az": "Yumşaq mebel",
+        "en": "Upholstered furniture",
+        "ua": "М’які меблі",
+        "ru": "Мягкая мебель"
+      }
+    },
+    {
+      "id": "beds",
+      "name": {
+        "az": "Çarpayılar",
+        "en": "Beds",
+        "ua": "Ліжка",
+        "ru": "Кровати"
+      }
+    },
+    {
+      "id": "bathrooms",
+      "name": {
+        "az": "Vanna otağı",
+        "en": "Bathroom",
+        "ua": "Ванна кімната",
+        "ru": "Ванная"
+      }
+    },
+    {
+      "id": "hallway",
+      "name": {
+        "az": "Dəhliz",
+        "en": "Hallway",
+        "ua": "Передпокій",
+        "ru": "Прихожая"
+      }
+    },
+    {
+      "id": "decor",
+      "name": {
+        "az": "Dekor və panellər",
+        "en": "Decor and panels",
+        "ua": "Декор і панно",
+        "ru": "Декор и панно"
+      }
+    },
+    {
+      "id": "kitchens",
+      "name": {
+        "az": "Mətbəxlər",
+        "en": "Kitchens",
+        "ua": "Кухні",
+        "ru": "Кухни"
+      }
+    }
+  ]
+}

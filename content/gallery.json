@@ -1,0 +1,1448 @@
+{
+  "items": [
+    {
+      "title": {
+        "az": "Güzgülü konsol",
+        "en": "Console with mirror",
+        "ua": "Консоль із дзеркалом",
+        "ru": "Консоль с зеркалом"
+      },
+      "category": "hallway",
+      "description": {
+        "az": "ağac, oyma, ağ rəng",
+        "en": "wood, carving, white finish",
+        "ua": "дерево, різьблення, білий колір",
+        "ru": "дерево, резьба, белый цвет"
+      },
+      "photos": [
+        {
+          "image": "/img/hallway/hallway-01.webp",
+          "position": "50% 62%"
+        },
+        {
+          "image": "/img/hallway/hallway-01-1.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/hallway/hallway-01-2.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/hallway/hallway-01-3.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/hallway/hallway-01-4.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Divan",
+        "en": "Sofa",
+        "ua": "Диван",
+        "ru": "Диван"
+      },
+      "category": "soft",
+      "description": {
+        "az": "kapitone parça",
+        "en": "tufted upholstery",
+        "ua": "тканина капітоне",
+        "ru": "ткань капитоне"
+      },
+      "photos": [
+        {
+          "image": "/img/sofas/sofas-01.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Vanna tumbası və şkaf",
+        "en": "Vanity unit with tall cabinet",
+        "ua": "Тумба й пенал для ванної",
+        "ru": "Тумба и пенал для ванной"
+      },
+      "category": "bathrooms",
+      "description": {
+        "az": "boyalı fasadlar",
+        "en": "painted fronts",
+        "ua": "фарбовані фасади",
+        "ru": "крашеные фасады"
+      },
+      "photos": [
+        {
+          "image": "/img/bathrooms/bathrooms-01.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Kabinet masası",
+        "en": "Executive desk",
+        "ua": "Кабінетний стіл",
+        "ru": "Кабинетный стол"
+      },
+      "category": "tables",
+      "description": {
+        "az": "ağac, oyma",
+        "en": "wood, carving",
+        "ua": "дерево, різьблення",
+        "ru": "дерево, резьба"
+      },
+      "photos": [
+        {
+          "image": "/img/tables/tables-02.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/tables/tables-03.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/tables/tables-01.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Yemək masası",
+        "en": "Dining table",
+        "ua": "Обідній стіл",
+        "ru": "Обеденный стол"
+      },
+      "category": "tables",
+      "description": {
+        "az": "ağac",
+        "en": "wood",
+        "ua": "дерево",
+        "ru": "дерево"
+      },
+      "photos": [
+        {
+          "image": "/img/tables/tables-06.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/tables/tables-05.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/tables/tables-08.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/tables/tables-04.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/tables/tables-09.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/tables/tables-04-1.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/tables/tables-04-2.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/tables/tables-04-3.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Güzgülü asma rəf",
+        "en": "Floating shelf with mirror",
+        "ua": "Підвісна полиця з дзеркалом",
+        "ru": "Подвесная полка с зеркалом"
+      },
+      "category": "hallway",
+      "description": {
+        "az": "ağac, ağ fasad",
+        "en": "wood, white fronts",
+        "ua": "дерево, білі фасади",
+        "ru": "дерево, белые фасады"
+      },
+      "photos": [
+        {
+          "image": "/img/hallway/hallway-02.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Kökdən skamya",
+        "en": "Root bench",
+        "ua": "Лава з кореня",
+        "ru": "Скамья из корня"
+      },
+      "category": "chairs",
+      "description": {
+        "az": "ağac",
+        "en": "wood",
+        "ua": "дерево",
+        "ru": "дерево"
+      },
+      "photos": [
+        {
+          "image": "/img/chairs/chairs-01.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/chairs/chair01-1.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Asma tumba",
+        "en": "Floating vanity",
+        "ua": "Підвісна тумба",
+        "ru": "Подвесная тумба"
+      },
+      "category": "bathrooms",
+      "description": {
+        "az": "ağ fasadlar",
+        "en": "white fronts",
+        "ua": "білі фасади",
+        "ru": "белые фасады"
+      },
+      "photos": [
+        {
+          "image": "/img/bathrooms/bathrooms-03.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/bathrooms/bathrooms-04.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/bathrooms/bathrooms-05.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Quraşdırılmış kitabxana",
+        "en": "Built-in library",
+        "ua": "Вбудована бібліотека",
+        "ru": "Встроенная библиотека"
+      },
+      "category": "wardrobes",
+      "description": {
+        "az": "ağac",
+        "en": "wood",
+        "ua": "дерево",
+        "ru": "дерево"
+      },
+      "photos": [
+        {
+          "image": "/img/wardrobes/wardrobes-01.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/wardrobes/wardrobes-02.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Stul",
+        "en": "Chair",
+        "ua": "Стілець",
+        "ru": "Стул"
+      },
+      "category": "chairs",
+      "description": {
+        "az": "ağac, yumşaq parça",
+        "en": "wood, upholstery",
+        "ua": "дерево, м’яка тканина",
+        "ru": "дерево, мягкая ткань"
+      },
+      "photos": [
+        {
+          "image": "/img/chairs/chairs-08.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/chairs/chairs-06.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/chairs/chairs-07.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/chairs/chari-06-1.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/chairs/chari-06-2.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Mətbəx",
+        "en": "Kitchen",
+        "ua": "Кухня",
+        "ru": "Кухня"
+      },
+      "category": "kitchens",
+      "description": {
+        "az": "ağ fasadlar, ağac üst",
+        "en": "white fronts, wooden worktop",
+        "ua": "білі фасади, дерев’яна стільниця",
+        "ru": "белые фасады, деревянная столешница"
+      },
+      "photos": [
+        {
+          "image": "/img/kitchens/kitchens-01.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/kitchens/kitchens-02.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/kitchens/kitchens-03.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Şüşə vitrin",
+        "en": "Glass cabinet",
+        "ua": "Скляна вітрина",
+        "ru": "Стеклянная витрина"
+      },
+      "category": "wardrobes",
+      "description": {
+        "az": "ağac, şüşə",
+        "en": "wood, glass",
+        "ua": "дерево, скло",
+        "ru": "дерево, стекло"
+      },
+      "photos": [
+        {
+          "image": "/img/wardrobes/wardrobes-04.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/wardrobes/wardrobes-05.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/wardrobes/wardrobes-06.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Dekorativ divar panelləri",
+        "en": "Decorative wall panels",
+        "ua": "Декоративні панно на стіну",
+        "ru": "Декоративные панно на стену"
+      },
+      "category": "decor",
+      "description": {
+        "az": "ağac",
+        "en": "wood",
+        "ua": "дерево",
+        "ru": "дерево"
+      },
+      "photos": [
+        {
+          "image": "/img/wall-panels/wall-panels-02.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/wall-panels/wall-panels-03.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/wall-panels/wall-panels-01.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/wall-panels/wall-panels-01-1.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Vitrin şkafı",
+        "en": "Display cabinet",
+        "ua": "Шафа-вітрина",
+        "ru": "Шкаф-витрина"
+      },
+      "category": "wardrobes",
+      "description": {
+        "az": "ağac, oyma",
+        "en": "wood, carving",
+        "ua": "дерево, різьблення",
+        "ru": "дерево, резьба"
+      },
+      "photos": [
+        {
+          "image": "/img/wardrobes/wardrobes-03.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Çarpayı",
+        "en": "Bed",
+        "ua": "Ліжко",
+        "ru": "Кровать"
+      },
+      "category": "beds",
+      "description": {
+        "az": "yumşaq başlıq",
+        "en": "upholstered headboard",
+        "ua": "м’яке узголів’я",
+        "ru": "мягкое изголовье"
+      },
+      "photos": [
+        {
+          "image": "/img/beds/beds-02.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/beds/beds-01.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Stul",
+        "en": "Chair",
+        "ua": "Стілець",
+        "ru": "Стул"
+      },
+      "category": "chairs",
+      "description": {
+        "az": "ağac, yumşaq parça",
+        "en": "wood, upholstery",
+        "ua": "дерево, м’яка тканина",
+        "ru": "дерево, мягкая ткань"
+      },
+      "photos": [
+        {
+          "image": "/img/chairs/chairs-03.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/chairs/chairs-04.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/chairs/chair-3-1.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Mətbəx",
+        "en": "Kitchen",
+        "ua": "Кухня",
+        "ru": "Кухня"
+      },
+      "category": "kitchens",
+      "description": {
+        "az": "ağac fasadlar",
+        "en": "wooden fronts",
+        "ua": "дерев’яні фасади",
+        "ru": "деревянные фасады"
+      },
+      "photos": [
+        {
+          "image": "/img/kitchens/kitchens-04.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/kitchens/kitchens-05.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/kitchens/kitchens-06.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Kreslo",
+        "en": "Armchair",
+        "ua": "Крісло",
+        "ru": "Кресло"
+      },
+      "category": "chairs",
+      "description": {
+        "az": "ağac, yumşaq oturacaq",
+        "en": "wood, soft seat",
+        "ua": "дерево, м’яке сидіння",
+        "ru": "дерево, мягкое сиденье"
+      },
+      "photos": [
+        {
+          "image": "/img/chairs/chairs-15.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Kreslo",
+        "en": "Armchair",
+        "ua": "Крісло",
+        "ru": "Кресло"
+      },
+      "category": "chairs",
+      "description": {
+        "az": "ağac, yumşaq parça",
+        "en": "wood, upholstery",
+        "ua": "дерево, м’яка тканина",
+        "ru": "дерево, мягкая ткань"
+      },
+      "photos": [
+        {
+          "image": "/img/chairs/chairs-18.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/chairs/chair-18-1.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/chairs/chair-18-2.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Qarderob otağı",
+        "en": "Walk-in closet",
+        "ua": "Гардеробна",
+        "ru": "Гардеробная"
+      },
+      "category": "wardrobes",
+      "description": {
+        "az": "ağ fasadlar",
+        "en": "white fronts",
+        "ua": "білі фасади",
+        "ru": "белые фасады"
+      },
+      "photos": [
+        {
+          "image": "/img/wardrobes/wardrobes-17.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/wardrobes/wardrobes-18.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Təkərli servis masası",
+        "en": "Serving trolley",
+        "ua": "Сервірувальний столик на колесах",
+        "ru": "Сервировочный столик на колёсах"
+      },
+      "category": "tables",
+      "description": {
+        "az": "ağac",
+        "en": "wood",
+        "ua": "дерево",
+        "ru": "дерево"
+      },
+      "photos": [
+        {
+          "image": "/img/tables/tables-12.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/tables/tables-11.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/tables/tables-11-1.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Divara bərkidilən masa",
+        "en": "Wall-mounted desk",
+        "ua": "Настінний розкладний стіл",
+        "ru": "Настенный раскладной стол"
+      },
+      "category": "tables",
+      "description": {
+        "az": "ağac",
+        "en": "wood",
+        "ua": "дерево",
+        "ru": "дерево"
+      },
+      "photos": [
+        {
+          "image": "/img/tables/tables-14.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Qatlanan masa",
+        "en": "Folding table",
+        "ua": "Розкладний стіл",
+        "ru": "Раскладной стол"
+      },
+      "category": "tables",
+      "description": {
+        "az": "ağac",
+        "en": "wood",
+        "ua": "дерево",
+        "ru": "дерево"
+      },
+      "photos": [
+        {
+          "image": "/img/tables/table15-1.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/tables/table15-2.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Qatlanan masa",
+        "en": "Folding table",
+        "ua": "Розкладний стіл",
+        "ru": "Раскладной стол"
+      },
+      "category": "tables",
+      "description": {
+        "az": "ağac, ağ fasad",
+        "en": "wood, white fronts",
+        "ua": "дерево, білі фасади",
+        "ru": "дерево, белые фасады"
+      },
+      "photos": [
+        {
+          "image": "/img/tables/tables-16.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "TV tumbası",
+        "en": "TV unit",
+        "ua": "ТВ-тумба",
+        "ru": "ТВ-тумба"
+      },
+      "category": "tables",
+      "description": {
+        "az": "ağ fasadlar",
+        "en": "white fronts",
+        "ua": "білі фасади",
+        "ru": "белые фасады"
+      },
+      "photos": [
+        {
+          "image": "/img/tables/tables-17.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Ağac kəsiklərindən masalar",
+        "en": "Tables from wood slices",
+        "ua": "Столики зі зрізів дерева",
+        "ru": "Столики из срезов дерева"
+      },
+      "category": "chairs",
+      "description": {
+        "az": "ağac, metal",
+        "en": "wood, metal",
+        "ua": "дерево, метал",
+        "ru": "дерево, металл"
+      },
+      "photos": [
+        {
+          "image": "/img/chairs/chairs-02.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Kreslo",
+        "en": "Armchair",
+        "ua": "Крісло",
+        "ru": "Кресло"
+      },
+      "category": "chairs",
+      "description": {
+        "az": "ağac, yumşaq parça",
+        "en": "wood, upholstery",
+        "ua": "дерево, м’яка тканина",
+        "ru": "дерево, мягкая ткань"
+      },
+      "photos": [
+        {
+          "image": "/img/chairs/chairs-05.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Stul",
+        "en": "Chair",
+        "ua": "Стілець",
+        "ru": "Стул"
+      },
+      "category": "chairs",
+      "description": {
+        "az": "ağac, yumşaq parça",
+        "en": "wood, upholstery",
+        "ua": "дерево, м’яка тканина",
+        "ru": "дерево, мягкая ткань"
+      },
+      "photos": [
+        {
+          "image": "/img/chairs/chairs-10.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/chairs/chairs-09.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Kreslo",
+        "en": "Armchair",
+        "ua": "Крісло",
+        "ru": "Кресло"
+      },
+      "category": "chairs",
+      "description": {
+        "az": "ağac, yumşaq parça",
+        "en": "wood, upholstery",
+        "ua": "дерево, м’яка тканина",
+        "ru": "дерево, мягкая ткань"
+      },
+      "photos": [
+        {
+          "image": "/img/chairs/chairs-11.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Yemək qrupu",
+        "en": "Dining set",
+        "ua": "Обідня група",
+        "ru": "Обеденная группа"
+      },
+      "category": "chairs",
+      "description": {
+        "az": "ağac, yumşaq parça",
+        "en": "wood, upholstery",
+        "ua": "дерево, м’яка тканина",
+        "ru": "дерево, мягкая ткань"
+      },
+      "photos": [
+        {
+          "image": "/img/chairs/chairs-12.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Kreslolar",
+        "en": "Armchairs",
+        "ua": "Крісла",
+        "ru": "Кресла"
+      },
+      "category": "chairs",
+      "description": {
+        "az": "ağac, yumşaq parça",
+        "en": "wood, upholstery",
+        "ua": "дерево, м’яка тканина",
+        "ru": "дерево, мягкая ткань"
+      },
+      "photos": [
+        {
+          "image": "/img/chairs/chairs-14.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/chairs/chairs-13.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Kreslo",
+        "en": "Armchair",
+        "ua": "Крісло",
+        "ru": "Кресло"
+      },
+      "category": "chairs",
+      "description": {
+        "az": "ağac, yumşaq parça",
+        "en": "wood, upholstery",
+        "ua": "дерево, м’яка тканина",
+        "ru": "дерево, мягкая ткань"
+      },
+      "photos": [
+        {
+          "image": "/img/chairs/chairs-16.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Bar stulları",
+        "en": "Bar stools",
+        "ua": "Барні стільці",
+        "ru": "Барные стулья"
+      },
+      "category": "chairs",
+      "description": {
+        "az": "ağac",
+        "en": "wood",
+        "ua": "дерево",
+        "ru": "дерево"
+      },
+      "photos": [
+        {
+          "image": "/img/chairs/chairs-17.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/chairs/chairs-17-1.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Puf",
+        "en": "Pouf",
+        "ua": "Пуф",
+        "ru": "Пуф"
+      },
+      "category": "chairs",
+      "description": {
+        "az": "ağac, yumşaq parça",
+        "en": "wood, upholstery",
+        "ua": "дерево, м’яка тканина",
+        "ru": "дерево, мягкая ткань"
+      },
+      "photos": [
+        {
+          "image": "/img/chairs/chairs-20.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/chairs/chair20-1.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Quraşdırılmış şkaf",
+        "en": "Built-in wardrobe",
+        "ua": "Вбудована шафа",
+        "ru": "Встроенный шкаф"
+      },
+      "category": "wardrobes",
+      "description": {
+        "az": "ağ fasadlar",
+        "en": "white fronts",
+        "ua": "білі фасади",
+        "ru": "белые фасады"
+      },
+      "photos": [
+        {
+          "image": "/img/wardrobes/wardrobes-07.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Sürüşən qapılı şkaf",
+        "en": "Sliding-door wardrobe",
+        "ua": "Шафа-купе",
+        "ru": "Шкаф-купе"
+      },
+      "category": "wardrobes",
+      "description": {
+        "az": "şüşə, metal",
+        "en": "glass, metal",
+        "ua": "скло, метал",
+        "ru": "стекло, металл"
+      },
+      "photos": [
+        {
+          "image": "/img/wardrobes/wardrobes-08.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/wardrobes/wardrobes-09.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "TV zonası",
+        "en": "TV wall unit",
+        "ua": "ТВ-зона",
+        "ru": "ТВ-зона"
+      },
+      "category": "wardrobes",
+      "description": {
+        "az": "ağac, şüşə",
+        "en": "wood, glass",
+        "ua": "дерево, скло",
+        "ru": "дерево, стекло"
+      },
+      "photos": [
+        {
+          "image": "/img/wardrobes/wardrobes-10.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Quraşdırılmış şkaf",
+        "en": "Built-in wardrobe",
+        "ua": "Вбудована шафа",
+        "ru": "Встроенный шкаф"
+      },
+      "category": "wardrobes",
+      "description": {
+        "az": "ağac fasadlar",
+        "en": "wooden fronts",
+        "ua": "дерев’яні фасади",
+        "ru": "деревянные фасады"
+      },
+      "photos": [
+        {
+          "image": "/img/wardrobes/wardrobes-11.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Quraşdırılmış şkaf",
+        "en": "Built-in wardrobe",
+        "ua": "Вбудована шафа",
+        "ru": "Встроенный шкаф"
+      },
+      "category": "wardrobes",
+      "description": {
+        "az": "ağ fasadlar",
+        "en": "white fronts",
+        "ua": "білі фасади",
+        "ru": "белые фасады"
+      },
+      "photos": [
+        {
+          "image": "/img/wardrobes/wardrobes-12.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/wardrobes/wardrobes-13.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/wardrobes/wardrobes-14.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Açıq rəflər",
+        "en": "Open shelving",
+        "ua": "Відкриті полиці",
+        "ru": "Открытые полки"
+      },
+      "category": "wardrobes",
+      "description": {
+        "az": "boyalı fasadlar",
+        "en": "painted fronts",
+        "ua": "фарбовані фасади",
+        "ru": "крашеные фасады"
+      },
+      "photos": [
+        {
+          "image": "/img/wardrobes/wardrobes-15.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Quraşdırılmış şkaf",
+        "en": "Built-in wardrobe",
+        "ua": "Вбудована шафа",
+        "ru": "Встроенный шкаф"
+      },
+      "category": "wardrobes",
+      "description": {
+        "az": "ağ və bej fasadlar",
+        "en": "white and beige fronts",
+        "ua": "білі й бежеві фасади",
+        "ru": "белые и бежевые фасады"
+      },
+      "photos": [
+        {
+          "image": "/img/wardrobes/wardrobes-16.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Künc divanı",
+        "en": "Corner sofa",
+        "ua": "Кутовий диван",
+        "ru": "Угловой диван"
+      },
+      "category": "soft",
+      "description": {
+        "az": "yumşaq parça",
+        "en": "upholstery",
+        "ua": "м’яка тканина",
+        "ru": "мягкая ткань"
+      },
+      "photos": [
+        {
+          "image": "/img/sofas/sofas-02.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Künc divanı",
+        "en": "Corner sofa",
+        "ua": "Кутовий диван",
+        "ru": "Угловой диван"
+      },
+      "category": "soft",
+      "description": {
+        "az": "yumşaq parça",
+        "en": "upholstery",
+        "ua": "м’яка тканина",
+        "ru": "мягкая ткань"
+      },
+      "photos": [
+        {
+          "image": "/img/sofas/sofas-03.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Künc divanı",
+        "en": "Corner sofa",
+        "ua": "Кутовий диван",
+        "ru": "Угловой диван"
+      },
+      "category": "soft",
+      "description": {
+        "az": "yumşaq parça",
+        "en": "upholstery",
+        "ua": "м’яка тканина",
+        "ru": "мягкая ткань"
+      },
+      "photos": [
+        {
+          "image": "/img/sofas/sofas-04.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Künc divanı",
+        "en": "Corner sofa",
+        "ua": "Кутовий диван",
+        "ru": "Угловой диван"
+      },
+      "category": "soft",
+      "description": {
+        "az": "yumşaq parça",
+        "en": "upholstery",
+        "ua": "м’яка тканина",
+        "ru": "мягкая ткань"
+      },
+      "photos": [
+        {
+          "image": "/img/sofas/sofas-05.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Podiumlu çarpayı",
+        "en": "Platform bed",
+        "ua": "Ліжко-подіум",
+        "ru": "Кровать-подиум"
+      },
+      "category": "beds",
+      "description": {
+        "az": "yumşaq üzlük, lamel",
+        "en": "upholstered, slatted base",
+        "ua": "м’яка оббивка, ламелі",
+        "ru": "мягкая обивка, ламели"
+      },
+      "photos": [
+        {
+          "image": "/img/beds/beds-03.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Gündüz çarpayıları / kuşetkalar",
+        "en": "Daybeds / chaises",
+        "ua": "Денні ліжка / кушетки",
+        "ru": "Дневные кровати / кушетки"
+      },
+      "category": "beds",
+      "description": {
+        "az": "yumşaq parça",
+        "en": "upholstery",
+        "ua": "м’яка тканина",
+        "ru": "мягкая ткань"
+      },
+      "photos": [
+        {
+          "image": "/img/beds/beds-04.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Vanna tumbası",
+        "en": "Bathroom vanity",
+        "ua": "Тумба для ванної",
+        "ru": "Тумба для ванной"
+      },
+      "category": "bathrooms",
+      "description": {
+        "az": "boyalı fasadlar",
+        "en": "painted fronts",
+        "ua": "фарбовані фасади",
+        "ru": "крашеные фасады"
+      },
+      "photos": [
+        {
+          "image": "/img/bathrooms/bathrooms-02.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "İkiqat tumba",
+        "en": "Double vanity",
+        "ua": "Подвійна тумба",
+        "ru": "Двойная тумба"
+      },
+      "category": "bathrooms",
+      "description": {
+        "az": "açıq rəngli fasadlar",
+        "en": "light fronts",
+        "ua": "світлі фасади",
+        "ru": "светлые фасады"
+      },
+      "photos": [
+        {
+          "image": "/img/bathrooms/bathrooms-06.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Güzgülü konsol",
+        "en": "Console with mirror",
+        "ua": "Консоль із дзеркалом",
+        "ru": "Консоль с зеркалом"
+      },
+      "category": "hallway",
+      "description": {
+        "az": "ağac, ağ fasad",
+        "en": "wood, white fronts",
+        "ua": "дерево, білі фасади",
+        "ru": "дерево, белые фасады"
+      },
+      "photos": [
+        {
+          "image": "/img/hallway/hallway-03.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Komod",
+        "en": "Sideboard",
+        "ua": "Комод",
+        "ru": "Комод"
+      },
+      "category": "hallway",
+      "description": {
+        "az": "ağac",
+        "en": "wood",
+        "ua": "дерево",
+        "ru": "дерево"
+      },
+      "photos": [
+        {
+          "image": "/img/hallway/hallway-04.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Kesonlu tavan",
+        "en": "Coffered ceiling",
+        "ua": "Кесонна стеля",
+        "ru": "Кессонный потолок"
+      },
+      "category": "decor",
+      "description": {
+        "az": "ağac",
+        "en": "wood",
+        "ua": "дерево",
+        "ru": "дерево"
+      },
+      "photos": [
+        {
+          "image": "/img/ceilings/ceilings-01.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Qonq altlığı",
+        "en": "Gong stand",
+        "ua": "Підставка під гонг",
+        "ru": "Подставка под гонг"
+      },
+      "category": "decor",
+      "description": {
+        "az": "ağac",
+        "en": "wood",
+        "ua": "дерево",
+        "ru": "дерево"
+      },
+      "photos": [
+        {
+          "image": "/img/decor/decor-01.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Oyma taxtalar",
+        "en": "Carved boards",
+        "ua": "Різьблені дошки",
+        "ru": "Резные доски"
+      },
+      "category": "decor",
+      "description": {
+        "az": "ağac",
+        "en": "wood",
+        "ua": "дерево",
+        "ru": "дерево"
+      },
+      "photos": [
+        {
+          "image": "/img/decor/decor-02.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/decor/decor-03.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/decor/decor-04.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Mətbəx və yemək masası",
+        "en": "Kitchen with dining table",
+        "ua": "Кухня й обідній стіл",
+        "ru": "Кухня и обеденный стол"
+      },
+      "category": "kitchens",
+      "description": {
+        "az": "ağ fasadlar",
+        "en": "white fronts",
+        "ua": "білі фасади",
+        "ru": "белые фасады"
+      },
+      "photos": [
+        {
+          "image": "/img/kitchens/kitchens-07.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/kitchens/kitchens-08.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/living-room/living-room-01.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/living-room/living-room-02.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "title": {
+        "az": "Mətbəx",
+        "en": "Kitchen",
+        "ua": "Кухня",
+        "ru": "Кухня"
+      },
+      "category": "kitchens",
+      "description": {
+        "az": "yaşıl fasadlar, ağac yuxarı şkaflar",
+        "en": "green fronts, wooden upper cabinets",
+        "ua": "зелені фасади, дерев’яні верхні шафи",
+        "ru": "зелёные фасады, деревянные верхние шкафы"
+      },
+      "photos": [
+        {
+          "image": "/img/kitchens/kitchens-09.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/kitchens/kitchens-10.webp",
+          "position": "50% 50%"
+        },
+        {
+          "image": "/img/kitchens/kitchens-11.webp",
+          "position": "50% 50%"
+        }
+      ],
+      "hidden": false
+    }
+  ]
+}

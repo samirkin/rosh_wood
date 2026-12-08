@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "value": 100,
+      "suffix": "+",
+      "label": {
+        "az": "həyata keçirilmiş layihə",
+        "en": "completed projects",
+        "ua": "реалізованих проєктів",
+        "ru": "реализованных проектов"
+      }
+    },
+    {
+      "value": 14,
+      "suffix": "+",
+      "label": {
+        "az": "illik təcrübə",
+        "en": "years of experience",
+        "ua": "років досвіду",
+        "ru": "лет опыта"
+      }
+    },
+    {
+      "value": 4,
+      "suffix": "",
+      "label": {
+        "az": "müraciətdən montaja qədər mərhələ",
+        "en": "stages from request to installation",
+        "ua": "етапи від заявки до монтажу",
+        "ru": "этапа от заявки до монтажа"
+      }
+    },
+    {
+      "value": 100,
+      "suffix": "%",
+      "label": {
+        "az": "ölçülərinizə görə istehsal",
+        "en": "made to your dimensions",
+        "ua": "виготовлення під ваші розміри",
+        "ru": "изготовление под ваши размеры"
+      }
+    }
+  ]
+}

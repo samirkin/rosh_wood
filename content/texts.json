@@ -1,0 +1,122 @@
+{
+  "about_1": {
+    "az": "Haqqımızda",
+    "en": "About us",
+    "ua": "Про нас",
+    "ru": "О нас"
+  },
+  "about_2": {
+    "az": "Rosh Wood — sizin məkanınız üçün yaradılmış <strong>mebel və dülgərlik məmulatları</strong>.",
+    "en": "Rosh Wood: <strong>furniture and joinery</strong> made for your space.",
+    "ua": "Rosh Wood — <strong>меблі та столярні вироби</strong>, створені для вашого простору.",
+    "ru": "Rosh Wood — <strong>мебель и столярные изделия</strong>, созданные для вашего пространства."
+  },
+  "about_3": {
+    "az": "14 ildir ki, fərdi layihələri həyata keçiririk: tək bir masadan bütöv obyektin kompleks abadlaşdırılmasına qədər. Xüsusi ustalığımız təbii ağacla işdir: masiv, oyma və qeyri-standart formalar. Həmçinin DSP və digər materiallarla işləyir, onları ideyaya və məmulatın təyinatına uyğun seçirik.<br><br>Sifarişin bütün mərhələlərini bir komanda aparır: eskiz və hesablamadan istehsala və montaja qədər. Bu, ideyanı hər detalda qorumağa və yekun nəticəyə cavabdeh olmağa kömək edir.<br><br>Bizim üçün iş o zaman tamamlanır ki, hər şey düşünülmüş, dəqiq hazırlanmış və səliqə ilə quraşdırılmış olsun. Bütün işlərə zəmanət: 2 il.",
+    "en": "For 14 years we have been bringing individual projects to life, from a single table to the complete fit-out of an entire property. Our particular craft is working with natural wood: solid timber, carving and non-standard forms. We also work with chipboard and other materials, choosing them to suit the concept and purpose of each piece.<br><br>One team leads every stage of an order, from sketch and estimate to production and installation. This helps us keep the concept intact in every detail and answer for the final result.<br><br>For us, a job is finished when everything has been thought through, precisely made and neatly installed. Guarantee on all work: 2 years.",
+    "ua": "Уже 14 років ми втілюємо індивідуальні проєкти — від одного столу до комплексного облаштування всього об’єкта. Наша особлива майстерність — робота з натуральним деревом: масивом, різьбленням і нестандартними формами. Також працюємо з ДСП та іншими матеріалами, добираючи їх відповідно до задуму й призначення виробу.<br><br>Усі етапи замовлення веде одна команда: від ескізу та розрахунку до виготовлення й монтажу. Це допомагає нам зберегти задум у кожній деталі та відповідати за кінцевий результат.<br><br>Для нас робота завершена, коли все продумано, точно виготовлено й акуратно встановлено. Гарантія на всі роботи — 2 роки.",
+    "ru": "Уже 14 лет мы воплощаем индивидуальные проекты — от одного стола до комплексного оснащения всего объекта. Наше особое мастерство — работа с натуральным деревом: массивом, резьбой и нестандартными формами. Также работаем с ДСП и другими материалами, подбирая их в соответствии с замыслом и назначением изделия.<br><br>Все этапы заказа ведёт одна команда: от эскиза и расчёта до изготовления и монтажа. Это помогает нам сохранить замысел в каждой детали и отвечать за конечный результат.<br><br>Для нас работа завершена, когда всё продумано, точно изготовлено и аккуратно установлено. Гарантия на все работы — 2 года."
+  },
+  "works_1": {
+    "az": "Layihələrimiz",
+    "en": "Our work",
+    "ua": "Наші роботи",
+    "ru": "Наши работы"
+  },
+  "process_1": {
+    "az": "Necə işləyirik",
+    "en": "How we work",
+    "ua": "Як ми працюємо",
+    "ru": "Как мы работаем"
+  },
+  "process_2": {
+    "az": "Müraciətdən<br>montaja qədər<br>dörd addım",
+    "en": "Four steps<br>from request<br>to installation",
+    "ua": "Чотири кроки<br>від заявки<br>до монтажу",
+    "ru": "Четыре шага<br>от заявки<br>до монтажа"
+  },
+  "process_3": {
+    "az": "Müraciət",
+    "en": "Request",
+    "ua": "Заявка",
+    "ru": "Заявка"
+  },
+  "process_4": {
+    "az": "Sifariş buraxırsınız və ya WhatsApp-da yazırsınız. İş saatlarında 1 saat ərzində zəng edirik.",
+    "en": "You leave a request or write on WhatsApp. During working hours we call you back within an hour.",
+    "ua": "Залишаєте заявку або пишете у WhatsApp. У робочий час передзвонюємо протягом години.",
+    "ru": "Оставляете заявку или пишете в WhatsApp. В рабочее время перезваниваем в течение часа."
+  },
+  "process_5": {
+    "az": "Müzakirə",
+    "en": "Discussion",
+    "ua": "Обговорення",
+    "ru": "Обсуждение"
+  },
+  "process_6": {
+    "az": "Ölçüləri, materialı, büdcəni və istəkləri dəqiqləşdiririk. Haradan başlamağı məsləhət görürük.",
+    "en": "We clarify dimensions, material, budget and wishes, and suggest where to start.",
+    "ua": "Уточнюємо розміри, матеріал, бюджет і побажання. Підказуємо, з чого почати.",
+    "ru": "Уточняем размеры, материал, бюджет и пожелания. Подсказываем, с чего начать."
+  },
+  "process_7": {
+    "az": "İstehsal",
+    "en": "Production",
+    "ua": "Виготовлення",
+    "ru": "Изготовление"
+  },
+  "process_8": {
+    "az": "Məmulatı emalatxanada sizin ölçülərinizə görə hazırlayırıq. Kiçik məmulatlar 2–3 həftəyə hazırlanır, mürəkkəb sifarişlər isə 3 aya qədər çəkə bilər.",
+    "en": "We make the piece in our workshop to your dimensions. Small pieces take 2–3 weeks to make; complex orders can take up to 3 months.",
+    "ua": "Виготовляємо виріб у майстерні за вашими розмірами. Малі вироби виготовляємо за 2–3 тижні, складні замовлення — до 3 місяців.",
+    "ru": "Изготавливаем изделие в мастерской по вашим размерам. Небольшие изделия изготавливаем за 2–3 недели, сложные заказы — до 3 месяцев."
+  },
+  "process_9": {
+    "az": "Montaj",
+    "en": "Installation",
+    "ua": "Монтаж",
+    "ru": "Монтаж"
+  },
+  "process_10": {
+    "az": "Məmulatı yerində quraşdırırıq. Bütün görülən işlərə 2 il zəmanət verilir.",
+    "en": "We install the piece on site. All completed work comes with a 2-year guarantee.",
+    "ua": "Встановлюємо виріб на місці. На всі виконані роботи діє гарантія 2 роки.",
+    "ru": "Устанавливаем изделие на месте. На все выполненные работы действует гарантия 2 года."
+  },
+  "reviews_1": {
+    "az": "Müştərilər nə deyir",
+    "en": "What clients say",
+    "ua": "Що кажуть клієнти",
+    "ru": "Что говорят клиенты"
+  },
+  "contact_title_1": {
+    "az": "Ideyanız var?<br>Gəlin onu<br>müzakirə edək.",
+    "en": "Got an idea?<br>Let’s talk<br>about it.",
+    "ua": "Є задум?<br>Поговорімо<br>про нього.",
+    "ru": "Есть замысел?<br>Давайте поговорим<br>о нём."
+  },
+  "contact_lead_1": {
+    "az": "Nə lazım olduğunu yazın: iş saatlarında 1 saat ərzində zəng edib haradan başlamağı məsləhət görəcəyik.",
+    "en": "Tell us what you need. During working hours we will call you back within an hour and suggest where to start.",
+    "ua": "Розкажіть, що потрібно: у робочий час ми передзвонимо протягом години і підкажемо, з чого почати.",
+    "ru": "Расскажите, что нужно: в рабочее время мы перезвоним в течение часа и подскажем, с чего начать."
+  },
+  "footer_about_1": {
+    "az": "Fərdi sifarişlə mebel. Ağac, DSP və digər materiallar.",
+    "en": "Custom-made furniture. Wood, chipboard and other materials.",
+    "ua": "Індивідуальні меблі на замовлення. Дерево, ДСП та інші матеріали.",
+    "ru": "Индивидуальная мебель на заказ. Дерево, ДСП и другие материалы."
+  },
+  "footer_hours_1": {
+    "az": "Hər gün 10:00–20:00",
+    "en": "Daily 10:00–20:00",
+    "ua": "Щодня 10:00–20:00",
+    "ru": "Ежедневно 10:00–20:00"
+  },
+  "footer_bottom_1": {
+    "az": "© 2026 Rosh Wood. Bütün hüquqlar qorunur.",
+    "en": "© 2026 Rosh Wood. All rights reserved.",
+    "ua": "© 2026 Rosh Wood. Усі права захищено.",
+    "ru": "© 2026 Rosh Wood. Все права защищены."
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "name": {
+        "az": "Ramil Hüseynov",
+        "en": "Ramil Huseynov",
+        "ua": "Раміль Хусейнов",
+        "ru": "Рамиль Хусейнов"
+      },
+      "product": {
+        "az": "Kapitone divan",
+        "en": "Tufted sofa",
+        "ua": "Диван із капітоне",
+        "ru": "Диван с капитоне"
+      },
+      "text": {
+        "az": "Divandan çox razıyam! Kapitone tikişi səliqəli işlənib, parça toxunuşa xoşdur və gözəl görünür. Ustalar ölçüləri otağımıza dəqiq uyğunlaşdırdılar. Həm gözəl, həm də rahat alındı. Təşəkkür edirəm!",
+        "en": "Very happy with the sofa! The tufting is stitched neatly, and the fabric feels pleasant and looks great. The craftsmen fitted the dimensions exactly to our room. It turned out both beautiful and comfortable. Thank you!",
+        "ua": "Дуже задоволений диваном! Капітоне прошите акуратно, тканина приємна на дотик і гарно виглядає. Майстри точно підігнали розміри під нашу кімнату. Вийшло і красиво, і зручно. Дякую!",
+        "ru": "Очень доволен диваном! Капитоне прошито аккуратно, ткань приятная на ощупь и красиво выглядит. Мастера точно подогнали размеры под нашу комнату. Получилось и красиво, и удобно. Спасибо!"
+      },
+      "stars": 5,
+      "photo": "/img/review-sofa.webp",
+      "position": "50% 78%",
+      "hidden": false
+    },
+    {
+      "name": {
+        "az": "Vaqif Rəmixanov",
+        "en": "Vagif Remikhanov",
+        "ua": "Вагіф Реміханов",
+        "ru": "Вагиф Ремиханов"
+      },
+      "product": {
+        "az": "Vanna otağı mebeli",
+        "en": "Bathroom furniture",
+        "ua": "Меблі для ванної кімнати",
+        "ru": "Мебель для ванной комнаты"
+      },
+      "text": {
+        "az": "Vanna otağı üçün asma tumba və hündür şkaf sifariş etmişdim. Ölçülər kaflara dəqiq uyğunlaşdırıldı, furnitura və tutacaqlar keyfiyyətlidir. Quraşdırma bir gün çəkdi, hər şey bərabər və səliqəli dayanır.",
+        "en": "I ordered a wall-hung vanity unit and a tall cabinet for the bathroom. The dimensions were fitted exactly to the tiles, and the hardware and handles are good quality. Installation took one day, and everything sits level and neat.",
+        "ua": "Замовляв підвісну тумбу та високий пенал для ванної кімнати. Розміри підігнали точно під плитку, фурнітура й ручки якісні. Монтаж зайняв один день, усе стоїть рівно й охайно.",
+        "ru": "Заказывал подвесную тумбу и высокий пенал для ванной комнаты. Размеры подогнали точно под плитку, фурнитура и ручки качественные. Монтаж занял один день, всё стоит ровно и аккуратно."
+      },
+      "stars": 5,
+      "photo": "/img/review-bathroom.webp",
+      "position": "50% 62%",
+      "hidden": false
+    },
+    {
+      "name": {
+        "az": "Rəşad Məmmədov",
+        "en": "Rashad Mammadov",
+        "ua": "Рашад Маммедов",
+        "ru": "Рашад Маммедов"
+      },
+      "product": {
+        "az": "Əllinci illər üslubunda bufet",
+        "en": "Fifties-style sideboard",
+        "ua": "Буфет у стилі 1950-х",
+        "ru": "Буфет в стиле 1950-х"
+      },
+      "text": {
+        "az": "Əllinci illər üslubunda bufet xoşuma gəldi və eyni üslubda sifariş etdim. Məhz təsəvvür etdiyim kimi hazırladılar: qoz ağacı, sadə xətlər, artıq heç nə yox. Otağa əla yaraşır.",
+        "en": "I liked a fifties-style sideboard and ordered one in the same style. They made it just as I imagined: walnut, clean lines, nothing superfluous. It fits the room perfectly.",
+        "ua": "Мені сподобався буфет у стилі п’ятдесятих, і я замовив такий самий за стилем. Зробили саме так, як я уявляв: горіх, прості лінії, нічого зайвого. Він чудово вписався в кімнату.",
+        "ru": "Мне понравился буфет в стиле пятидесятых, и я заказал такой же по стилю. Сделали именно так, как я представлял: орех, простые линии, ничего лишнего. Он отлично вписался в комнату."
+      },
+      "stars": 5,
+      "photo": "/img/hallway/hallway-04.webp",
+      "position": "50% 50%",
+      "hidden": false
+    }
+  ]
+}
