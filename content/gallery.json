@@ -2,36 +2,6 @@
   "items": [
     {
       "title": {
-        "az": "Картина",
-        "en": "",
-        "ua": "",
-        "ru": ""
-      },
-      "category": "hallway",
-      "photos": [
-        {
-          "image": "/img/mone1.webp",
-          "position": "50% 50%"
-        },
-        {
-          "image": "/img/Salvador-Munk.webp",
-          "position": "50% 50%"
-        },
-        {
-          "image": "/img/salvador.webp",
-          "position": "50% 50%"
-        }
-      ],
-      "description": {
-        "az": "",
-        "en": "",
-        "ua": "",
-        "ru": ""
-      },
-      "hidden": false
-    },
-    {
-      "title": {
         "az": "Güzgülü konsol",
         "en": "Console with mirror",
         "ua": "Консоль із дзеркалом",
